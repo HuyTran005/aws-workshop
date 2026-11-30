@@ -2,665 +2,665 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/"
+                href="https://huytran005.github.io/aws-workshop/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/"
+                href="https://huytran005.github.io/aws-workshop/vi/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.1-workshop-overview/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.1-workshop-overview/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.1-workshop-overview/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.1-workshop-overview/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.1-workshop-overview/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.1-workshop-overview/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.1-blog1/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/3-blogsposted/3.1-blog1/</loc>
     <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.1-blog1/"
+                href="https://huytran005.github.io/aws-workshop/3-blogsposted/3.1-blog1/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/3-blogsposted/3.1-blog1/"
+                href="https://huytran005.github.io/aws-workshop/vi/3-blogsposted/3.1-blog1/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/4-eventparticipated/4.1-event1/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/4-eventparticipated/4.1-event1/</loc>
     <lastmod>2026-09-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/4-eventparticipated/4.1-event1/"
+                href="https://huytran005.github.io/aws-workshop/4-eventparticipated/4.1-event1/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/4-eventparticipated/4.1-event1/"
+                href="https://huytran005.github.io/aws-workshop/vi/4-eventparticipated/4.1-event1/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.1-week1/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.1-week1/</loc>
     <lastmod>2026-09-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.1-week1/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.1-week1/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.1-week1/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.1-week1/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.1-prepare/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.1-prepare/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.1-prepare/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.1-prepare/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.4-s3-onprem/5.4.1-prepare/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/5.4.1-prepare/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.2-prerequisites/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.2-prerequisites/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.2-prerequisites/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.2-prerequisites/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.2-prerequisites/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.2-prerequisites/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/2-proposal/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/2-proposal/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/2-proposal/"
+                href="https://huytran005.github.io/aws-workshop/2-proposal/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/2-proposal/"
+                href="https://huytran005.github.io/aws-workshop/vi/2-proposal/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.2-blog2/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/3-blogsposted/3.2-blog2/</loc>
     <lastmod>2026-11-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.2-blog2/"
+                href="https://huytran005.github.io/aws-workshop/3-blogsposted/3.2-blog2/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/3-blogsposted/3.2-blog2/"
+                href="https://huytran005.github.io/aws-workshop/vi/3-blogsposted/3.2-blog2/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/4-eventparticipated/4.2-event2/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/4-eventparticipated/4.2-event2/</loc>
     <lastmod>2026-10-02T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/4-eventparticipated/4.2-event2/"
+                href="https://huytran005.github.io/aws-workshop/4-eventparticipated/4.2-event2/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/4-eventparticipated/4.2-event2/"
+                href="https://huytran005.github.io/aws-workshop/vi/4-eventparticipated/4.2-event2/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.2-week2/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.2-week2/</loc>
     <lastmod>2026-09-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.2-week2/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.2-week2/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.2-week2/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.2-week2/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.2-prerequiste/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.2-prerequiste/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.2-prerequiste/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.2-prerequiste/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.2-prerequiste/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.2-prerequiste/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/3-blogsposted/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/"
+                href="https://huytran005.github.io/aws-workshop/3-blogsposted/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/3-blogsposted/"
+                href="https://huytran005.github.io/aws-workshop/vi/3-blogsposted/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-vpc/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.3-vpc/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-vpc/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.3-vpc/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.3-vpc/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.3-vpc/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.3-blog3/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/3-blogsposted/3.3-blog3/</loc>
     <lastmod>2026-11-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.3-blog3/"
+                href="https://huytran005.github.io/aws-workshop/3-blogsposted/3.3-blog3/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/3-blogsposted/3.3-blog3/"
+                href="https://huytran005.github.io/aws-workshop/vi/3-blogsposted/3.3-blog3/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.3-week3/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.3-week3/</loc>
     <lastmod>2026-10-05T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.3-week3/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.3-week3/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.3-week3/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.3-week3/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-s3-vpc/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.3-s3-vpc/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.3-s3-vpc/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.3-s3-vpc/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.4-blog4/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/3-blogsposted/3.4-blog4/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/3-blogsposted/3.4-blog4/"
+                href="https://huytran005.github.io/aws-workshop/3-blogsposted/3.4-blog4/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/3-blogsposted/3.4-blog4/"
+                href="https://huytran005.github.io/aws-workshop/vi/3-blogsposted/3.4-blog4/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-iam-role/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.4-iam-role/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-iam-role/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.4-iam-role/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.4-iam-role/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-iam-role/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.4-week4/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.4-week4/</loc>
     <lastmod>2026-10-12T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.4-week4/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.4-week4/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.4-week4/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.4-week4/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.4-s3-onprem/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/4-eventparticipated/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/4-eventparticipated/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/4-eventparticipated/"
+                href="https://huytran005.github.io/aws-workshop/4-eventparticipated/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/4-eventparticipated/"
+                href="https://huytran005.github.io/aws-workshop/vi/4-eventparticipated/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.5-s3-ses/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.5-s3-ses/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.5-s3-ses/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.5-s3-ses/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.5-s3-ses/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.5-s3-ses/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.5-week5/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.5-week5/</loc>
     <lastmod>2026-10-19T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.5-week5/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.5-week5/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.5-week5/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.5-week5/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.5-policy/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.5-policy/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.5-policy/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.5-policy/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.5-policy/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.5-policy/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/6-self-evaluation/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/6-self-evaluation/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/6-self-evaluation/"
+                href="https://huytran005.github.io/aws-workshop/6-self-evaluation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/6-self-evaluation/"
+                href="https://huytran005.github.io/aws-workshop/vi/6-self-evaluation/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.6-ec2-ssm/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.6-ec2-ssm/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.6-ec2-ssm/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.6-ec2-ssm/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.6-ec2-ssm/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.6-ec2-ssm/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.6-week6/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.6-week6/</loc>
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.6-week6/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.6-week6/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.6-week6/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.6-week6/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.6-cleanup/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.6-cleanup/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.6-cleanup/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.6-cleanup/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.6-cleanup/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.6-cleanup/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/7-feedback/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/7-feedback/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/7-feedback/"
+                href="https://huytran005.github.io/aws-workshop/7-feedback/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/7-feedback/"
+                href="https://huytran005.github.io/aws-workshop/vi/7-feedback/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.7-app-deployment/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.7-app-deployment/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.7-app-deployment/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.7-app-deployment/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.7-app-deployment/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.7-app-deployment/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.7-week7/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.7-week7/</loc>
     <lastmod>2026-11-02T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.7-week7/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.7-week7/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.7-week7/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.7-week7/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.8-mongodb-atlas/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.8-mongodb-atlas/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.8-mongodb-atlas/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.8-mongodb-atlas/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.8-mongodb-atlas/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.8-mongodb-atlas/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.8-week8/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.8-week8/</loc>
     <lastmod>2026-11-09T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.8-week8/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.8-week8/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.8-week8/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.8-week8/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.9-e2e-troubleshooting/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.9-e2e-troubleshooting/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.9-e2e-troubleshooting/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.9-e2e-troubleshooting/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.9-e2e-troubleshooting/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.9-e2e-troubleshooting/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.9-week9/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.9-week9/</loc>
     <lastmod>2026-11-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.9-week9/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.9-week9/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.9-week9/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.9-week9/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.10-cleanup/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/5-workshop/5.10-cleanup/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/5-workshop/5.10-cleanup/"
+                href="https://huytran005.github.io/aws-workshop/5-workshop/5.10-cleanup/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/5-workshop/5.10-cleanup/"
+                href="https://huytran005.github.io/aws-workshop/vi/5-workshop/5.10-cleanup/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.10-week10/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.10-week10/</loc>
     <lastmod>2026-11-23T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.10-week10/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.10-week10/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.10-week10/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.10-week10/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.11-week11/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.11-week11/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.11-week11/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.11-week11/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.11-week11/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.11-week11/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.12-week12/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.12-week12/</loc>
     <lastmod>2026-12-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.12-week12/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.12-week12/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.12-week12/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.12-week12/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.13-week13/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.13-week13/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.13-week13/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.13-week13/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.13-week13/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.13-week13/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.14-week14/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/1-worklog/1.14-week14/</loc>
     <lastmod>2026-12-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/1-worklog/1.14-week14/"
+                href="https://huytran005.github.io/aws-workshop/1-worklog/1.14-week14/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/1-worklog/1.14-week14/"
+                href="https://huytran005.github.io/aws-workshop/vi/1-worklog/1.14-week14/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/categories/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/categories/"
+                href="https://huytran005.github.io/aws-workshop/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/categories/"
+                href="https://huytran005.github.io/aws-workshop/vi/categories/"
                 />
   </url><url>
-    <loc>https://github.com/HuyTran005/aws-workshop.git/tags/</loc>
+    <loc>https://huytran005.github.io/aws-workshop/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://github.com/HuyTran005/aws-workshop.git/tags/"
+                href="https://huytran005.github.io/aws-workshop/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="https://github.com/HuyTran005/aws-workshop.git/vi/tags/"
+                href="https://huytran005.github.io/aws-workshop/vi/tags/"
                 />
   </url>
 </urlset>

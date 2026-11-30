@@ -1,4 +1,4 @@
-baseURL = "/"
+baseURL = "https://huytran005.github.io/aws-workshop/"
 buildFuture = true
 relativeURLs = false
 canonifyURLs = false
