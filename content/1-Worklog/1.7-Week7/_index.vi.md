@@ -8,13 +8,12 @@ pre: " <b> 1.7. </b> "
 
 ## Tìm hiểu lưu trữ và cơ sở dữ liệu
 
-**Nội dung tự học bổ sung (gợi ý, cần xác nhận thực tế).**
-
 | Ngày | Địa điểm / hình thức | Nội dung công việc |
 | --- | --- | --- |
-| 02–08/11/2026 | Tự học tại nhà | Tìm hiểu Amazon S3, bucket, object, storage class và quyền truy cập. |
-| 02–08/11/2026 | Tự học tại nhà | So sánh S3, EBS và EFS; tìm hiểu vai trò của Amazon RDS và DynamoDB. |
+| 02/11/2026 | Tự học | Tự tìm hiểu Amazon S3: bucket, object key, storage class, versioning và cấu hình Block Public Access. |
+| 04/11/2026 | Tự học | Tự ôn và so sánh các dịch vụ lưu trữ (S3, EBS `gp3`, EFS) cùng sự khác biệt giữa Bucket Policy và IAM Policy. |
+| 06/11/2026 | Tự học | Tự tìm hiểu các dịch vụ cơ sở dữ liệu AWS (Amazon RDS, Aurora, DynamoDB) và bài toán phù hợp cho từng loại. |
 
-### Kết quả dự kiến
+### Kết quả / ghi chú
 
-Phân biệt các dịch vụ lưu trữ và lựa chọn dịch vụ phù hợp với ứng dụng.
+Phân biệt được các dịch vụ lưu trữ và cơ sở dữ liệu trên AWS để lựa chọn phù hợp với ứng dụng web.

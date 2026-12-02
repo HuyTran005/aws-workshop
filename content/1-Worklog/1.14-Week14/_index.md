@@ -12,7 +12,7 @@ pre: " <b> 1.14. </b> "
 
 | Date | Location / format | Activity |
 | --- | --- | --- |
-| 21/12/2026 | Self-study at home | Review the log, finalize records and summarize acquired skills. |
+| 21/12/2026 | Planned | Review the log, finalize records and summarize acquired skills. |
 
 ### Expected outcomes
 

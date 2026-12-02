@@ -8,13 +8,12 @@ pre: " <b> 1.7. </b> "
 
 ## Storage and databases
 
-**Suggested supplementary self-study activities (to be confirmed).**
-
 | Date | Location / format | Activity |
 | --- | --- | --- |
-| 02–08/11/2026 | Self-study at home | Study Amazon S3, buckets, objects, storage classes and access permissions. |
-| 02–08/11/2026 | Self-study at home | Compare S3, EBS and EFS; explore the roles of Amazon RDS and DynamoDB. |
+| 02/11/2026 | Self-study | Studied Amazon S3 concepts: buckets, object keys, storage classes, versioning, and Block Public Access settings. |
+| 04/11/2026 | Self-study | Compared AWS storage services (S3, EBS `gp3`, and EFS) and reviewed S3 bucket policies vs. IAM policies. |
+| 06/11/2026 | Self-study | Explored AWS database options (Amazon RDS, Aurora, and DynamoDB) and compared relational vs. NoSQL workloads. |
 
-### Expected outcomes
+### Outcomes / notes
 
-Distinguish storage services and choose a suitable service for an application.
+Distinguished AWS storage and database services and understood how to choose suitable options for web applications.

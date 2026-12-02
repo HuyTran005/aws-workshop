@@ -12,9 +12,9 @@ pre: " <b> 1.13. </b> "
 
 | Date | Location / format | Activity |
 | --- | --- | --- |
-| 14/12/2026 | Self-study at home | Review studied AWS services, especially S3, SES and IAM. |
-| 16/12/2026 | Self-study at home | Review architecture, access policies and storage/notification costs. |
-| 18/12/2026 | Self-study at home | Finalize the personal report and prepare presentation materials. |
+| 14/12/2026 | Planned | Review studied AWS services, especially S3, SES and IAM. |
+| 16/12/2026 | Planned | Review architecture, access policies and storage/notification costs. |
+| 18/12/2026 | Planned | Finalize the personal report and prepare presentation materials. |
 
 ### Expected outcomes
 

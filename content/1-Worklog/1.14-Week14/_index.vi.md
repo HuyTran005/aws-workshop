@@ -12,7 +12,7 @@ pre: " <b> 1.14. </b> "
 
 | Ngày | Địa điểm / hình thức | Nội dung công việc |
 | --- | --- | --- |
-| 21/12/2026 | Tự học tại nhà | Đối chiếu nhật ký, hoàn thiện hồ sơ và tổng kết những kỹ năng đã học. |
+| 21/12/2026 | Dự kiến | Đối chiếu nhật ký, hoàn thiện hồ sơ và tổng kết những kỹ năng đã học. |
 
 ### Kết quả dự kiến
 

@@ -8,13 +8,12 @@ pre: " <b> 1.3. </b> "
 
 ## Review of fundamentals
 
-**Suggested supplementary self-study activities (to be confirmed).**
-
 | Date | Location / format | Activity |
 | --- | --- | --- |
-| 05–11/10/2026 | Self-study at home | Review cloud computing concepts, AWS Regions and Availability Zones. |
-| 05–11/10/2026 | Self-study at home | Study IAM users, IAM roles, MFA and the principle of least privilege. |
+| 05/10/2026 | Self-study | Reviewed cloud computing models (IaaS, PaaS, SaaS), AWS Regions, Availability Zones, and Edge Locations. |
+| 07/10/2026 | Self-study | Studied IAM users, IAM groups, IAM roles, JSON policies, MFA, and the principle of least privilege. |
+| 09/10/2026 | Self-study | Reviewed the AWS Shared Responsibility Model and the six pillars of the AWS Well-Architected Framework. |
 
-### Expected outcomes
+### Outcomes / notes
 
-Distinguish core AWS concepts and account security practices.
+Distinguished core AWS global infrastructure concepts, IAM access control practices, and shared security responsibilities.

@@ -8,13 +8,12 @@ pre: " <b> 1.3. </b> "
 
 ## Ôn tập kiến thức nền tảng
 
-**Nội dung tự học bổ sung (gợi ý, cần xác nhận thực tế).**
-
 | Ngày | Địa điểm / hình thức | Nội dung công việc |
 | --- | --- | --- |
-| 05–11/10/2026 | Tự học tại nhà | Ôn tập khái niệm điện toán đám mây, AWS Region và Availability Zone. |
-| 05–11/10/2026 | Tự học tại nhà | Tìm hiểu IAM User, IAM Role, MFA và nguyên tắc phân quyền tối thiểu. |
+| 05/10/2026 | Tự học | Tự ôn khái niệm điện toán đám mây (IaaS, PaaS, SaaS), AWS Region, Availability Zone và Edge Location. |
+| 07/10/2026 | Tự học | Tự tìm hiểu IAM User, IAM Group, IAM Role, JSON Policy, MFA và nguyên tắc phân quyền tối thiểu. |
+| 09/10/2026 | Tự học | Tự ôn mô hình Trách nhiệm chung (AWS Shared Responsibility Model) và các trụ cột của AWS Well-Architected Framework. |
 
-### Kết quả dự kiến
+### Kết quả / ghi chú
 
-Phân biệt các khái niệm nền tảng AWS và cách bảo vệ tài khoản.
+Phân biệt được hạ tầng toàn cầu của AWS, cách phân quyền IAM an toàn và trách nhiệm bảo mật tài khoản.

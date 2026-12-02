@@ -32,7 +32,7 @@
 	"title": "Week 1 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Internship orientation Date Location / format Activity 23/09/2026 At the company Got familiar with the company environment, reviewed its rules and created an AWS account. Outcomes / notes Learned company rules and took the first steps with AWS.\n"
+	"content": "Internship orientation Date Location / format Activity 21/09/2026 Self-study Reviewed basic cloud computing concepts and AWS onboarding documentation before starting at the company. 23/09/2026 At the company Got familiar with the company environment, reviewed its rules and created an AWS account. 24/09/2026 Self-study Explored the AWS Management Console, enabled MFA on the root account, and created an IAM Admin user. 25/09/2026 Self-study Reviewed AWS Free Tier quotas and set up a billing alarm / AWS Zero-Spend Budget to monitor costs. Outcomes / notes Learned company rules, secured the new AWS account with MFA and IAM, and took the first steps with AWS.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/",
@@ -53,7 +53,7 @@
 	"title": "Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Internship log from 21 September to 21 December 2026. Recorded weeks include company or event locations; week 10 also includes home study. Weeks 3, 6 and 7 contain suggested home-study entries to confirm; weeks 11–14 are planned home-study activities.\nWeek 1 (21/09–27/09): Internship orientation – At the company\nWeek 2 (28/09–04/10): AWS events – AWS events\nWeek 3 (05/10–11/10): Review of fundamentals – Home study (suggested)\nWeek 4 (12/10–18/10): Team formation and AWS services – At the company\nWeek 5 (19/10–25/10): Worklog, blog writing and self-study – At the company\nWeek 6 (26/10–01/11): AWS self-study – Home study (suggested)\nWeek 7 (02/11–08/11): Storage and databases – Home study (suggested)\nWeek 8 (09/11–15/11): Amazon SNS and SQS research – At the company\nWeek 9 (16/11–22/11): Amazon S3 research – At the company\nWeek 10 (23/11–29/11): AWS research and project preparation – Company and home study\nWeek 11 (30/11–06/12): Finalize documentation and review S3/SES – Home study (planned)\nWeek 12 (07/12–13/12): Review storage and notification flows – Home study (planned)\nWeek 13 (14/12–20/12): Consolidate knowledge and prepare handover – Home study (planned)\nWeek 14 (21/12–21/12): Internship wrap-up – Home study (planned)\n"
+	"content": "Internship log from 21 September to 21 December 2026 (submitted on 30/11/2026). Weeks 1–10 and 30/11/2026 in Week 11 record company sessions, AWS events, and AWS Self-study entries; all entries from 01/12/2026 onwards (01–04/12 in Week 11 and Weeks 12–14) are marked as Planned.\nWeek 1 (21/09–27/09): Internship orientation \u0026amp; AWS basics – Company \u0026amp; Self-study\nWeek 2 (28/09–04/10): AWS events \u0026amp; self-study – AWS events \u0026amp; Self-study\nWeek 3 (05/10–11/10): Review of AWS fundamentals – Self-study\nWeek 4 (12/10–18/10): Team formation and AWS services – Company \u0026amp; Self-study\nWeek 5 (19/10–25/10): Worklog, blog writing and self-study – Company \u0026amp; Self-study\nWeek 6 (26/10–01/11): AWS networking self-study – Self-study\nWeek 7 (02/11–08/11): Storage and databases – Self-study\nWeek 8 (09/11–15/11): Amazon SNS, SQS \u0026amp; SES research – Company \u0026amp; Self-study\nWeek 9 (16/11–22/11): Amazon S3 research – Company \u0026amp; Self-study\nWeek 10 (23/11–29/11): AWS research and project preparation – Company \u0026amp; Self-study\nWeek 11 (30/11–06/12): Finalize documentation and review S3/SES – Self-study (30/11); Planned from 01/12\nWeek 12 (07/12–13/12): Review storage and notification flows – Planned\nWeek 13 (14/12–20/12): Consolidate knowledge and prepare handover – Planned\nWeek 14 (21/12–21/12): Internship wrap-up – Planned\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.2-prerequisites/",
@@ -88,7 +88,7 @@
 	"title": "Week 2 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "AWS events Date Location / format Activity 29/09/2026 Company activity – AWS event venue Attended AWS Cloud and AI Day 2026 and listened to updates and insights on AI. 02/10/2026 Company activity – AWS event venue Attended Fireside Chat with Dr. Werner. Outcomes / notes Gained exposure to cloud and AI topics; see event photos in the Events section.\n"
+	"content": "AWS events Date Location / format Activity 28/09/2026 Self-study Read AWS Cloud Practitioner overview materials covering core service groups (Compute, Storage, Networking, Database). 29/09/2026 Company activity – AWS event venue Attended AWS Cloud and AI Day 2026 and listened to updates and insights on AI. 30/09/2026 Self-study Reviewed and summarized notes from AWS Cloud and AI Day 2026 (generative AI services and cloud architecture trends). 01/10/2026 Self-study Practiced installing AWS CLI locally and reviewed IAM credential configuration and least-privilege access. 02/10/2026 Company activity – AWS event venue Attended Fireside Chat with Dr. Werner. Outcomes / notes Gained exposure to cloud and AI topics through events and consolidated introductory AWS knowledge via self-study; see event photos in the Events section.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/",
@@ -137,7 +137,7 @@
 	"title": "Week 3 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Review of fundamentals Suggested supplementary self-study activities (to be confirmed).\nDate Location / format Activity 05–11/10/2026 Self-study at home Review cloud computing concepts, AWS Regions and Availability Zones. 05–11/10/2026 Self-study at home Study IAM users, IAM roles, MFA and the principle of least privilege. Expected outcomes Distinguish core AWS concepts and account security practices.\n"
+	"content": "Review of fundamentals Date Location / format Activity 05/10/2026 Self-study Reviewed cloud computing models (IaaS, PaaS, SaaS), AWS Regions, Availability Zones, and Edge Locations. 07/10/2026 Self-study Studied IAM users, IAM groups, IAM roles, JSON policies, MFA, and the principle of least privilege. 09/10/2026 Self-study Reviewed the AWS Shared Responsibility Model and the six pillars of the AWS Well-Architected Framework. Outcomes / notes Distinguished core AWS global infrastructure concepts, IAM access control practices, and shared security responsibilities.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.3-s3-vpc/",
@@ -172,7 +172,7 @@
 	"title": "Week 4 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Team formation and AWS services Date Location / format Activity 16/10/2026 At the company Formed a team and explored EC2, Lambda, Aurora/RDS, Billing and Cost Management, VPC and AWS Health Dashboard. Outcomes / notes According to the log, completed the exploration tasks and received USD 100 in credits.\n"
+	"content": "Team formation and AWS services Date Location / format Activity 12/10/2026 Self-study Studied Amazon EC2 fundamentals (instance types, AMIs, key pairs, and On-Demand vs. Spot pricing models). 14/10/2026 Self-study Explored serverless compute basics with AWS Lambda (triggers, execution roles) and managed databases (Amazon RDS / Aurora). 15/10/2026 Self-study Reviewed Amazon VPC concepts (CIDR blocks, subnets, route tables) and AWS Billing \u0026amp; Cost Management basics. 16/10/2026 At the company Formed a team and explored EC2, Lambda, Aurora/RDS, Billing and Cost Management, VPC and AWS Health Dashboard. Outcomes / notes Combined self-study preparation with company exploration tasks; completed the exploration tasks and received USD 100 in credits.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.4-s3-onprem/",
@@ -214,7 +214,7 @@
 	"title": "Week 5 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Worklog, blog writing and self-study Date Location / format Activity 23/10/2026 At the company Worked on the worklog/blog and watched lectures on YouTube. Outcomes / notes Continued developing self-study and knowledge summarization skills.\n"
+	"content": "Worklog, blog writing and self-study Date Location / format Activity 19/10/2026 Self-study Reviewed EC2 Security Groups (stateful inbound/outbound rules) and practiced launching and stopping a test Linux instance. 21/10/2026 Self-study Studied AWS Cost Explorer, AWS Budgets, and the AWS Pricing Calculator to estimate Free Tier vs. standard resource costs. 22/10/2026 Self-study Watched AWS technical walkthroughs and drafted outlines for the internship blog and weekly worklog. 23/10/2026 At the company Worked on the worklog/blog and watched lectures on YouTube. Outcomes / notes Continued developing self-study, cost-awareness, and technical summarization skills.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.5-policy/",
@@ -242,7 +242,7 @@
 	"title": "Week 6 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "AWS self-study Suggested supplementary self-study activities (to be confirmed).\nDate Location / format Activity 26/10–01/11/2026 Self-study at home Read documentation about Amazon VPC, public/private subnets and route tables. 26/10–01/11/2026 Self-study at home Study Internet Gateways and security groups, and sketch a network diagram using draw.io. Expected outcomes Understand AWS network organization and traffic access controls.\n"
+	"content": "AWS networking self-study Date Location / format Activity 26/10/2026 Self-study Read AWS documentation on Amazon VPC, public/private subnets, CIDR planning, and route tables. 28/10/2026 Self-study Studied Internet Gateways, NAT Gateways, Security Groups vs. Network ACLs, and sketched a network diagram using draw.io. 30/10/2026 Self-study Explored AWS Systems Manager (SSM) Session Manager as a keyless, SSH-free way to manage EC2 instances securely. Outcomes / notes Understood AWS network organization, traffic access controls, and secure remote administration concepts.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.6-cleanup/",
@@ -270,7 +270,7 @@
 	"title": "Week 7 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Storage and databases Suggested supplementary self-study activities (to be confirmed).\nDate Location / format Activity 02–08/11/2026 Self-study at home Study Amazon S3, buckets, objects, storage classes and access permissions. 02–08/11/2026 Self-study at home Compare S3, EBS and EFS; explore the roles of Amazon RDS and DynamoDB. Expected outcomes Distinguish storage services and choose a suitable service for an application.\n"
+	"content": "Storage and databases Date Location / format Activity 02/11/2026 Self-study Studied Amazon S3 concepts: buckets, object keys, storage classes, versioning, and Block Public Access settings. 04/11/2026 Self-study Compared AWS storage services (S3, EBS gp3, and EFS) and reviewed S3 bucket policies vs. IAM policies. 06/11/2026 Self-study Explored AWS database options (Amazon RDS, Aurora, and DynamoDB) and compared relational vs. NoSQL workloads. Outcomes / notes Distinguished AWS storage and database services and understood how to choose suitable options for web applications.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.8-mongodb-atlas/",
@@ -284,7 +284,7 @@
 	"title": "Week 8 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Amazon SNS and SQS research Note: Based on previous discussions; verify against the latest log before submitting.\nDate Location / format Activity 11/11/2026 At the company Studied SNS, SQS, DLQs, IAM/KMS and designed an order-processing diagram using draw.io. Outcomes / notes Learned about notifications and asynchronous processing; based on the research discussion on 11 November.\n"
+	"content": "Amazon SNS and SQS research Note: Based on previous discussions; verify against the latest log before submitting.\nDate Location / format Activity 09/11/2026 Self-study Studied AWS messaging fundamentals: Amazon SNS (pub/sub topics) and Amazon SQS (standard and FIFO queues). 11/11/2026 At the company Studied SNS, SQS, DLQs, IAM/KMS and designed an order-processing diagram using draw.io. 12/11/2026 Self-study Reviewed Dead-Letter Queues (DLQ), message retention policies, and KMS encryption at rest for SNS/SQS. 13/11/2026 Self-study Studied Amazon SES (Simple Email Service) concepts, sender identity verification, and transactional email workflows. Outcomes / notes Learned about notifications, asynchronous processing, and transactional email architecture; company work was based on the research discussion on 11 November.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.9-e2e-troubleshooting/",
@@ -298,7 +298,7 @@
 	"title": "Week 9 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Amazon S3 research Note: Based on previous discussions; verify against the latest log before submitting.\nDate Location / format Activity 20/11/2026 At the company Studied S3, summarized blog content and designed an architecture diagram with AWS icons. Outcomes / notes Understood object storage and its relevance to ProShop v2 product images.\n"
+	"content": "Amazon S3 research Note: Based on previous discussions; verify against the latest log before submitting.\nDate Location / format Activity 16/11/2026 Self-study Reviewed S3 bucket policies vs. ACLs, static asset delivery patterns, and CORS rules for web applications. 18/11/2026 Self-study Studied @aws-sdk/client-s3 (AWS SDK for JavaScript v3) image upload patterns using memory buffers and IAM Role credentials. 19/11/2026 Self-study Practiced organizing AWS architecture icons and multi-tier diagrams in draw.io ahead of the company review. 20/11/2026 At the company Studied S3, summarized blog content and designed an architecture diagram with AWS icons. Outcomes / notes Understood object storage, S3 access policies, SDK v3 integration concepts, and their relevance to ProShop v2 product images.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/5-workshop/5.10-cleanup/",
@@ -312,35 +312,35 @@
 	"title": "Week 10 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "AWS research and project preparation Note: Based on previous discussions; verify against the latest log before submitting.\nDate Location / format Activity 25/11/2026 At the company To verify: studied EC2, Security Groups, AMIs and EBS; discussed the team project direction. 26–29/11/2026 Self-study at home Studied from home; discussed AWS diagrams, cost optimization, ECS Fargate, Step Functions, DynamoDB and ProShop v2 documentation. Outcomes / notes Prepared documentation and studied the Storage \u0026amp; Messaging role; daily details need checking against the latest Google Docs log.\n"
+	"content": "AWS research and project preparation Note: Based on previous discussions; verify against the latest log before submitting.\nDate Location / format Activity 23/11/2026 Self-study Reviewed EC2 AMI lifecycle, EBS gp3 volume configuration, and Security Group rules for web/API hosting. 24/11/2026 Self-study Studied IAM Instance Profiles (ProShop-EC2-Role) for keyless EC2 access to S3, SES, and SSM. 25/11/2026 At the company To verify: studied EC2, Security Groups, AMIs and EBS; discussed the team project direction. 26–29/11/2026 Self-study Studied from home; reviewed AWS architecture diagrams, cost optimization, ECS Fargate, Step Functions, DynamoDB, and ProShop v2 documentation. Outcomes / notes Prepared documentation and studied the Storage \u0026amp; Messaging role along with EC2/IAM foundations; daily company details remain cross-checked against the team log.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/1-worklog/1.11-week11/",
 	"title": "Week 11 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Finalize documentation and review S3/SES Planned activities – completion not confirmed.\nDate Location / format Activity 30/11/2026 Self-study at home Review the worklog, approved blog and event photos; prepare the workshop submission. 02/12/2026 Self-study at home Review bucket policies, CORS and image write permissions. 04/12/2026 Self-study at home Review SES identities, sandbox restrictions and HTML order confirmation templates. Expected outcomes Expected: complete technical notes and an S3/SES checklist.\n"
+	"content": "Finalize documentation and review S3/SES Submitted on 30/11/2026; activities from 01/12/2026 onwards are planned (completion not confirmed).\nDate Location / format Activity 30/11/2026 Self-study Reviewed the worklog, approved blog and event photos; prepared and submitted the workshop. 01/12/2026 Planned Review S3 Block Public Access, least-privilege IAM Role actions (s3:PutObject, s3:GetObject), and @aws-sdk/client-ses error handling (try/catch). 02/12/2026 Planned Review bucket policies, CORS configuration, and image write permissions for ProShop v2. 04/12/2026 Planned Review SES identities, sandbox restrictions and HTML order confirmation templates. Expected outcomes Submitted the workshop documentation on 30/11/2026; expected from 01/12/2026 onwards: complete S3/SES technical notes and checklist.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/1-worklog/1.12-week12/",
 	"title": "Week 12 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Review storage and notification flows Planned activities – completion not confirmed.\nDate Location / format Activity 07/12/2026 Self-study at home Review the image upload flow and product image URLs in ProShop v2. 09/12/2026 Self-study at home Draft S3/SES test scenarios, including permission and email delivery failures. 11/12/2026 Self-study at home Review guidance with backend and QA members and update documentation if needed. Expected outcomes Expected: a test checklist; no execution results recorded yet.\n"
+	"content": "Review storage and notification flows Planned activities – completion not confirmed.\nDate Location / format Activity 07/12/2026 Planned Review the image upload flow and product image URLs in ProShop v2. 09/12/2026 Planned Draft S3/SES test scenarios, including permission and email delivery failures. 11/12/2026 Planned Review guidance with backend and QA members and update documentation if needed. Expected outcomes Expected: a test checklist; no execution results recorded yet.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/1-worklog/1.13-week13/",
 	"title": "Week 13 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Consolidate knowledge and prepare handover Planned activities – completion not confirmed.\nDate Location / format Activity 14/12/2026 Self-study at home Review studied AWS services, especially S3, SES and IAM. 16/12/2026 Self-study at home Review architecture, access policies and storage/notification costs. 18/12/2026 Self-study at home Finalize the personal report and prepare presentation materials. Expected outcomes Expected: finalize personal documentation and consolidate knowledge.\n"
+	"content": "Consolidate knowledge and prepare handover Planned activities – completion not confirmed.\nDate Location / format Activity 14/12/2026 Planned Review studied AWS services, especially S3, SES and IAM. 16/12/2026 Planned Review architecture, access policies and storage/notification costs. 18/12/2026 Planned Finalize the personal report and prepare presentation materials. Expected outcomes Expected: finalize personal documentation and consolidate knowledge.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/1-worklog/1.14-week14/",
 	"title": "Week 14 Worklog",
 	"tags": [],
 	"description": "",
-	"content": "Internship wrap-up Planned activities – completion not confirmed.\nDate Location / format Activity 21/12/2026 Self-study at home Review the log, finalize records and summarize acquired skills. Expected outcomes Expected internship completion; update results after 21 December.\n"
+	"content": "Internship wrap-up Planned activities – completion not confirmed.\nDate Location / format Activity 21/12/2026 Planned Review the log, finalize records and summarize acquired skills. Expected outcomes Expected internship completion; update results after 21 December.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/categories/",

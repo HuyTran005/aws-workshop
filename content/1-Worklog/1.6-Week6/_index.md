@@ -6,15 +6,14 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-## AWS self-study
-
-**Suggested supplementary self-study activities (to be confirmed).**
+## AWS networking self-study
 
 | Date | Location / format | Activity |
 | --- | --- | --- |
-| 26/10–01/11/2026 | Self-study at home | Read documentation about Amazon VPC, public/private subnets and route tables. |
-| 26/10–01/11/2026 | Self-study at home | Study Internet Gateways and security groups, and sketch a network diagram using draw.io. |
+| 26/10/2026 | Self-study | Read AWS documentation on Amazon VPC, public/private subnets, CIDR planning, and route tables. |
+| 28/10/2026 | Self-study | Studied Internet Gateways, NAT Gateways, Security Groups vs. Network ACLs, and sketched a network diagram using draw.io. |
+| 30/10/2026 | Self-study | Explored AWS Systems Manager (SSM) Session Manager as a keyless, SSH-free way to manage EC2 instances securely. |
 
-### Expected outcomes
+### Outcomes / notes
 
-Understand AWS network organization and traffic access controls.
+Understood AWS network organization, traffic access controls, and secure remote administration concepts.

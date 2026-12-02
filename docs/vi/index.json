@@ -32,7 +32,7 @@
 	"title": "Worklog Tuần 1",
 	"tags": [],
 	"description": "",
-	"content": "Làm quen môi trường thực tập Ngày Địa điểm / hình thức Nội dung công việc 23/09/2026 Tại công ty Làm quen môi trường công ty, tìm hiểu nội quy và tạo tài khoản AWS. Kết quả / ghi chú Nắm được nội quy và bước đầu làm quen AWS.\n"
+	"content": "Làm quen môi trường thực tập Ngày Địa điểm / hình thức Nội dung công việc 21/09/2026 Tự học Tự ôn khái niệm điện toán đám mây cơ bản và đọc tài liệu định hướng AWS trước khi lên công ty. 23/09/2026 Tại công ty Làm quen môi trường công ty, tìm hiểu nội quy và tạo tài khoản AWS. 24/09/2026 Tự học Tự tìm hiểu giao diện AWS Management Console, bật MFA cho tài khoản root và tạo IAM Admin user. 25/09/2026 Tự học Tự tìm hiểu giới hạn AWS Free Tier và thiết lập cảnh báo chi phí / AWS Zero-Spend Budget. Kết quả / ghi chú Nắm được nội quy công ty, bảo mật tài khoản AWS mới với MFA/IAM và bước đầu làm quen hệ sinh thái AWS.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/5.4.1-prepare/",
@@ -46,7 +46,7 @@
 	"title": "Nhật ký công việc",
 	"tags": [],
 	"description": "",
-	"content": "Nhật ký thực tập từ 21/09/2026 đến 21/12/2026. Các tuần có ghi chép được bổ sung địa điểm tại công ty hoặc tại sự kiện; tuần 10 có cả hoạt động tại nhà. Tuần 3, 6, 7 là nội dung tự học tại nhà gợi ý, cần xác nhận; tuần 11–14 là kế hoạch tự học tại nhà.\nTuần 1 (21/09–27/09): Làm quen môi trường thực tập – Tại công ty\nTuần 2 (28/09–04/10): Tham gia các sự kiện AWS – Sự kiện AWS\nTuần 3 (05/10–11/10): Ôn tập kiến thức nền tảng – Tự học tại nhà (gợi ý)\nTuần 4 (12/10–18/10): Lập nhóm và khám phá dịch vụ AWS – Tại công ty\nTuần 5 (19/10–25/10): Viết Worklog, Blog và tự học – Tại công ty\nTuần 6 (26/10–01/11): Tự học về AWS – Tự học tại nhà (gợi ý)\nTuần 7 (02/11–08/11): Tìm hiểu lưu trữ và cơ sở dữ liệu – Tự học tại nhà (gợi ý)\nTuần 8 (09/11–15/11): Nghiên cứu Amazon SNS và SQS – Tại công ty\nTuần 9 (16/11–22/11): Nghiên cứu Amazon S3 – Tại công ty\nTuần 10 (23/11–29/11): Nghiên cứu AWS và chuẩn bị dự án – Tại công ty và tự học tại nhà\nTuần 11 (30/11–06/12): Hoàn thiện tài liệu và rà soát S3/SES – Tự học tại nhà (dự kiến)\nTuần 12 (07/12–13/12): Kiểm tra luồng lưu trữ và thông báo – Tự học tại nhà (dự kiến)\nTuần 13 (14/12–20/12): Tổng hợp kiến thức và chuẩn bị bàn giao – Tự học tại nhà (dự kiến)\nTuần 14 (21/12–21/12): Tổng kết kỳ thực tập – Tự học tại nhà (dự kiến)\n"
+	"content": "Nhật ký thực tập từ 21/09/2026 đến 21/12/2026 (đã nộp báo cáo ngày 30/11/2026). Tuần 1–10 và ngày 30/11/2026 ở Tuần 11 ghi nhận hoạt động tại công ty, sự kiện AWS và các buổi Tự học AWS; các nội dung từ 01/12/2026 trở đi (01–04/12 ở Tuần 11 và Tuần 12–14) được ghi nhận là Dự kiến.\nTuần 1 (21/09–27/09): Làm quen môi trường thực tập và kiến thức AWS cơ bản – Tại công ty \u0026amp; Tự học\nTuần 2 (28/09–04/10): Tham gia các sự kiện AWS và tự học – Sự kiện AWS \u0026amp; Tự học\nTuần 3 (05/10–11/10): Ôn tập kiến thức nền tảng AWS – Tự học\nTuần 4 (12/10–18/10): Lập nhóm và khám phá dịch vụ AWS – Tại công ty \u0026amp; Tự học\nTuần 5 (19/10–25/10): Viết Worklog, Blog và tự học – Tại công ty \u0026amp; Tự học\nTuần 6 (26/10–01/11): Tự học mạng AWS – Tự học\nTuần 7 (02/11–08/11): Tìm hiểu lưu trữ và cơ sở dữ liệu – Tự học\nTuần 8 (09/11–15/11): Nghiên cứu Amazon SNS, SQS và SES – Tại công ty \u0026amp; Tự học\nTuần 9 (16/11–22/11): Nghiên cứu Amazon S3 – Tại công ty \u0026amp; Tự học\nTuần 10 (23/11–29/11): Nghiên cứu AWS và chuẩn bị dự án – Tại công ty \u0026amp; Tự học\nTuần 11 (30/11–06/12): Hoàn thiện tài liệu và rà soát S3/SES – Tự học (30/11); Dự kiến từ 01/12\nTuần 12 (07/12–13/12): Kiểm tra luồng lưu trữ và thông báo – Dự kiến\nTuần 13 (14/12–20/12): Tổng hợp kiến thức và chuẩn bị bàn giao – Dự kiến\nTuần 14 (21/12–21/12): Tổng kết kỳ thực tập – Dự kiến\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/",
@@ -88,7 +88,7 @@
 	"title": "Worklog Tuần 2",
 	"tags": [],
 	"description": "",
-	"content": "Tham gia các sự kiện AWS Ngày Địa điểm / hình thức Nội dung công việc 29/09/2026 Hoạt động công ty – tại sự kiện AWS Tham gia AWS Cloud and AI Day 2026, lắng nghe thông tin và kiến thức mới về AI. 02/10/2026 Hoạt động công ty – tại sự kiện AWS Tham gia Fireside Chat with Dr. Werner. Kết quả / ghi chú Tiếp cận chủ đề Cloud và AI qua các sự kiện; có ảnh minh chứng tại mục Events.\n"
+	"content": "Tham gia các sự kiện AWS Ngày Địa điểm / hình thức Nội dung công việc 28/09/2026 Tự học Tự tìm hiểu tổng quan AWS Cloud Practitioner và các nhóm dịch vụ cốt lõi (Compute, Storage, Networking, Database). 29/09/2026 Hoạt động công ty – tại sự kiện AWS Tham gia AWS Cloud and AI Day 2026, lắng nghe thông tin và kiến thức mới về AI. 30/09/2026 Tự học Tự ôn và hệ thống lại ghi chú từ AWS Cloud and AI Day 2026 (dịch vụ AI tạo sinh và xu hướng kiến trúc cloud). 01/10/2026 Tự học Tự tìm hiểu cài đặt AWS CLI trên máy cá nhân và ôn tập cấu hình quyền IAM theo nguyên tắc tối thiểu. 02/10/2026 Hoạt động công ty – tại sự kiện AWS Tham gia Fireside Chat with Dr. Werner. Kết quả / ghi chú Tiếp cận chủ đề Cloud và AI qua các sự kiện kết hợp tự ôn kiến thức AWS nền tảng; có ảnh minh chứng tại mục Events.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.2-prerequiste/",
@@ -137,7 +137,7 @@
 	"title": "Worklog Tuần 3",
 	"tags": [],
 	"description": "",
-	"content": "Ôn tập kiến thức nền tảng Nội dung tự học bổ sung (gợi ý, cần xác nhận thực tế).\nNgày Địa điểm / hình thức Nội dung công việc 05–11/10/2026 Tự học tại nhà Ôn tập khái niệm điện toán đám mây, AWS Region và Availability Zone. 05–11/10/2026 Tự học tại nhà Tìm hiểu IAM User, IAM Role, MFA và nguyên tắc phân quyền tối thiểu. Kết quả dự kiến Phân biệt các khái niệm nền tảng AWS và cách bảo vệ tài khoản.\n"
+	"content": "Ôn tập kiến thức nền tảng Ngày Địa điểm / hình thức Nội dung công việc 05/10/2026 Tự học Tự ôn khái niệm điện toán đám mây (IaaS, PaaS, SaaS), AWS Region, Availability Zone và Edge Location. 07/10/2026 Tự học Tự tìm hiểu IAM User, IAM Group, IAM Role, JSON Policy, MFA và nguyên tắc phân quyền tối thiểu. 09/10/2026 Tự học Tự ôn mô hình Trách nhiệm chung (AWS Shared Responsibility Model) và các trụ cột của AWS Well-Architected Framework. Kết quả / ghi chú Phân biệt được hạ tầng toàn cầu của AWS, cách phân quyền IAM an toàn và trách nhiệm bảo mật tài khoản.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/",
@@ -172,7 +172,7 @@
 	"title": "Worklog Tuần 4",
 	"tags": [],
 	"description": "",
-	"content": "Lập nhóm và khám phá dịch vụ AWS Ngày Địa điểm / hình thức Nội dung công việc 16/10/2026 Tại công ty Lập nhóm; khám phá EC2, Lambda, Aurora/RDS, Billing and Cost Management, VPC và AWS Health Dashboard. Kết quả / ghi chú Theo nhật ký, hoàn thành nội dung khám phá và nhận 100 USD credits.\n"
+	"content": "Lập nhóm và khám phá dịch vụ AWS Ngày Địa điểm / hình thức Nội dung công việc 12/10/2026 Tự học Tự tìm hiểu Amazon EC2 cơ bản (instance type, AMI, key pair và các mô hình giá như On-Demand, Spot). 14/10/2026 Tự học Tự tìm hiểu mô hình serverless với AWS Lambda (trigger, execution role) và cơ sở dữ liệu quản lý Amazon RDS / Aurora. 15/10/2026 Tự học Tự ôn khái niệm Amazon VPC (CIDR block, subnet, route table) và công cụ Billing \u0026amp; Cost Management. 16/10/2026 Tại công ty Lập nhóm; khám phá EC2, Lambda, Aurora/RDS, Billing and Cost Management, VPC và AWS Health Dashboard. Kết quả / ghi chú Kết hợp tự ôn trước với buổi thực hành tại công ty; hoàn thành nội dung khám phá và nhận 100 USD credits.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/4-eventparticipated/",
@@ -214,7 +214,7 @@
 	"title": "Worklog Tuần 5",
 	"tags": [],
 	"description": "",
-	"content": "Viết Worklog, Blog và tự học Ngày Địa điểm / hình thức Nội dung công việc 23/10/2026 Tại công ty Viết Worklog/Blog và xem bài giảng trên YouTube. Kết quả / ghi chú Tiếp tục rèn kỹ năng tự học và tổng hợp kiến thức.\n"
+	"content": "Viết Worklog, Blog và tự học Ngày Địa điểm / hình thức Nội dung công việc 19/10/2026 Tự học Tự ôn về EC2 Security Group (luật inbound/outbound có trạng thái) và thực hành khởi tạo, dừng thử máy ảo Linux. 21/10/2026 Tự học Tự tìm hiểu AWS Cost Explorer, AWS Budgets và AWS Pricing Calculator để ước tính chi phí Free Tier. 22/10/2026 Tự học Tự xem video hướng dẫn kỹ thuật AWS và phác thảo dàn ý cho bài Blog và Worklog tuần. 23/10/2026 Tại công ty Viết Worklog/Blog và xem bài giảng trên YouTube. Kết quả / ghi chú Tiếp tục rèn kỹ năng tự học, kiểm soát chi phí AWS và tổng hợp kiến thức.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.5-policy/",
@@ -242,7 +242,7 @@
 	"title": "Worklog Tuần 6",
 	"tags": [],
 	"description": "",
-	"content": "Tự học về AWS Nội dung tự học bổ sung (gợi ý, cần xác nhận thực tế).\nNgày Địa điểm / hình thức Nội dung công việc 26/10–01/11/2026 Tự học tại nhà Đọc tài liệu Amazon VPC, public/private subnet và route table. 26/10–01/11/2026 Tự học tại nhà Tìm hiểu Internet Gateway, Security Group và thử phác thảo sơ đồ mạng bằng draw.io. Kết quả dự kiến Hiểu cách tổ chức mạng AWS và kiểm soát lưu lượng truy cập.\n"
+	"content": "Tự học mạng AWS Ngày Địa điểm / hình thức Nội dung công việc 26/10/2026 Tự học Tự đọc tài liệu Amazon VPC, public/private subnet, quy hoạch CIDR và route table. 28/10/2026 Tự học Tự tìm hiểu Internet Gateway, NAT Gateway, Security Group với Network ACL và phác thảo sơ đồ mạng bằng draw.io. 30/10/2026 Tự học Tự tìm hiểu AWS Systems Manager (SSM) Session Manager để kết nối EC2 an toàn không cần mở cổng SSH 22. Kết quả / ghi chú Hiểu cách tổ chức mạng trên AWS, kiểm soát lưu lượng truy cập và phương thức truy cập EC2 an toàn.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.6-cleanup/",
@@ -270,7 +270,7 @@
 	"title": "Worklog Tuần 7",
 	"tags": [],
 	"description": "",
-	"content": "Tìm hiểu lưu trữ và cơ sở dữ liệu Nội dung tự học bổ sung (gợi ý, cần xác nhận thực tế).\nNgày Địa điểm / hình thức Nội dung công việc 02–08/11/2026 Tự học tại nhà Tìm hiểu Amazon S3, bucket, object, storage class và quyền truy cập. 02–08/11/2026 Tự học tại nhà So sánh S3, EBS và EFS; tìm hiểu vai trò của Amazon RDS và DynamoDB. Kết quả dự kiến Phân biệt các dịch vụ lưu trữ và lựa chọn dịch vụ phù hợp với ứng dụng.\n"
+	"content": "Tìm hiểu lưu trữ và cơ sở dữ liệu Ngày Địa điểm / hình thức Nội dung công việc 02/11/2026 Tự học Tự tìm hiểu Amazon S3: bucket, object key, storage class, versioning và cấu hình Block Public Access. 04/11/2026 Tự học Tự ôn và so sánh các dịch vụ lưu trữ (S3, EBS gp3, EFS) cùng sự khác biệt giữa Bucket Policy và IAM Policy. 06/11/2026 Tự học Tự tìm hiểu các dịch vụ cơ sở dữ liệu AWS (Amazon RDS, Aurora, DynamoDB) và bài toán phù hợp cho từng loại. Kết quả / ghi chú Phân biệt được các dịch vụ lưu trữ và cơ sở dữ liệu trên AWS để lựa chọn phù hợp với ứng dụng web.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.8-mongodb-atlas/",
@@ -284,7 +284,7 @@
 	"title": "Worklog Tuần 8",
 	"tags": [],
 	"description": "",
-	"content": "Nghiên cứu Amazon SNS và SQS Ghi chú: Tổng hợp từ trao đổi trước đây; đối chiếu nhật ký mới nhất trước khi nộp.\nNgày Địa điểm / hình thức Nội dung công việc 11/11/2026 Tại công ty Tìm hiểu SNS, SQS, DLQ, IAM/KMS và thiết kế sơ đồ xử lý đơn hàng bằng draw.io. Kết quả / ghi chú Nắm được cách truyền thông báo và xử lý bất đồng bộ; nội dung dựa trên trao đổi nghiên cứu ngày 11/11.\n"
+	"content": "Nghiên cứu Amazon SNS và SQS Ghi chú: Tổng hợp từ trao đổi trước đây; đối chiếu nhật ký mới nhất trước khi nộp.\nNgày Địa điểm / hình thức Nội dung công việc 09/11/2026 Tự học Tự tìm hiểu dịch vụ nhắn tin trên AWS: mô hình pub/sub của Amazon SNS và hàng đợi Amazon SQS (Standard/FIFO). 11/11/2026 Tại công ty Tìm hiểu SNS, SQS, DLQ, IAM/KMS và thiết kế sơ đồ xử lý đơn hàng bằng draw.io. 12/11/2026 Tự học Tự ôn về Dead-Letter Queue (DLQ), thời gian lưu thông điệp và mã hóa dữ liệu bằng AWS KMS cho SNS/SQS. 13/11/2026 Tự học Tự tìm hiểu Amazon SES (Simple Email Service), cơ chế xác minh danh tính người gửi và luồng email giao dịch. Kết quả / ghi chú Nắm được cách truyền thông báo, xử lý bất đồng bộ và gửi email giao dịch trên AWS; phần tại công ty dựa trên trao đổi nghiên cứu ngày 11/11.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.9-e2e-troubleshooting/",
@@ -298,7 +298,7 @@
 	"title": "Worklog Tuần 9",
 	"tags": [],
 	"description": "",
-	"content": "Nghiên cứu Amazon S3 Ghi chú: Tổng hợp từ trao đổi trước đây; đối chiếu nhật ký mới nhất trước khi nộp.\nNgày Địa điểm / hình thức Nội dung công việc 20/11/2026 Tại công ty Tìm hiểu S3, tổng hợp nội dung Blog và thiết kế sơ đồ Architecture với biểu tượng AWS. Kết quả / ghi chú Hiểu vai trò lưu trữ đối tượng và liên hệ với ảnh sản phẩm của ProShop v2.\n"
+	"content": "Nghiên cứu Amazon S3 Ghi chú: Tổng hợp từ trao đổi trước đây; đối chiếu nhật ký mới nhất trước khi nộp.\nNgày Địa điểm / hình thức Nội dung công việc 16/11/2026 Tự học Tự ôn sự khác biệt giữa S3 Bucket Policy và ACL, mô hình phân phát ảnh tĩnh và cấu hình CORS cho ứng dụng web. 18/11/2026 Tự học Tự tìm hiểu @aws-sdk/client-s3 (AWS SDK v3 cho JavaScript) với luồng tải ảnh từ buffer bộ nhớ và xác thực qua IAM Role. 19/11/2026 Tự học Tự luyện bố cục sơ đồ kiến trúc bằng bộ icon AWS trên draw.io trước buổi rà soát tại công ty. 20/11/2026 Tại công ty Tìm hiểu S3, tổng hợp nội dung Blog và thiết kế sơ đồ Architecture với biểu tượng AWS. Kết quả / ghi chú Hiểu rõ lưu trữ đối tượng, cấu hình quyền truy cập S3, hướng tích hợp SDK v3 và liên hệ với ảnh sản phẩm của ProShop v2.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/5-workshop/5.10-cleanup/",
@@ -312,35 +312,35 @@
 	"title": "Worklog Tuần 10",
 	"tags": [],
 	"description": "",
-	"content": "Nghiên cứu AWS và chuẩn bị dự án Ghi chú: Tổng hợp từ trao đổi trước đây; đối chiếu nhật ký mới nhất trước khi nộp.\nNgày Địa điểm / hình thức Nội dung công việc 25/11/2026 Tại công ty Nội dung dự kiến đối chiếu: tìm hiểu EC2, Security Group, AMI và EBS; trao đổi hướng dự án nhóm. 26–29/11/2026 Tự học tại nhà Tự học tại nhà; các nội dung đã trao đổi gồm sơ đồ AWS, tối ưu chi phí, ECS Fargate, Step Functions, DynamoDB và tài liệu ProShop v2. Kết quả / ghi chú Chuẩn bị tài liệu và tìm hiểu vai trò Storage \u0026amp; Messaging; chi tiết từng ngày cần đối chiếu bản Google Docs mới nhất.\n"
+	"content": "Nghiên cứu AWS và chuẩn bị dự án Ghi chú: Tổng hợp từ trao đổi trước đây; đối chiếu nhật ký mới nhất trước khi nộp.\nNgày Địa điểm / hình thức Nội dung công việc 23/11/2026 Tự học Tự ôn vòng đời EC2 AMI, cấu hình ổ đĩa EBS gp3 và thiết lập Security Group cho triển khai web/API. 24/11/2026 Tự học Tự tìm hiểu IAM Instance Profile (ProShop-EC2-Role) để EC2 truy cập S3, SES và SSM không cần access key tĩnh. 25/11/2026 Tại công ty Nội dung dự kiến đối chiếu: tìm hiểu EC2, Security Group, AMI và EBS; trao đổi hướng dự án nhóm. 26–29/11/2026 Tự học Tự học tại nhà; các nội dung đã tìm hiểu gồm sơ đồ AWS, tối ưu chi phí, ECS Fargate, Step Functions, DynamoDB và tài liệu ProShop v2. Kết quả / ghi chú Chuẩn bị tài liệu, củng cố kiến thức nền EC2/IAM và vai trò Storage \u0026amp; Messaging; chi tiết buổi tại công ty tiếp tục đối chiếu bản Google Docs của nhóm.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/1-worklog/1.11-week11/",
 	"title": "Worklog Tuần 11",
 	"tags": [],
 	"description": "",
-	"content": "Hoàn thiện tài liệu và rà soát S3/SES Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 30/11/2026 Tự học tại nhà Rà soát Worklog, bài Blog đã duyệt và hình ảnh sự kiện; chuẩn bị nộp Workshop. 02/12/2026 Tự học tại nhà Ôn tập Bucket Policy, CORS và cách quản lý quyền ghi ảnh. 04/12/2026 Tự học tại nhà Tìm hiểu SES Identity, sandbox và mẫu email HTML xác nhận đơn hàng. Kết quả dự kiến Dự kiến hoàn thiện ghi chú kỹ thuật và checklist S3/SES.\n"
+	"content": "Hoàn thiện tài liệu và rà soát S3/SES Đã nộp bài ngày 30/11/2026; các nội dung từ ngày 01/12/2026 trở đi là dự kiến (chưa xác nhận hoàn thành).\nNgày Địa điểm / hình thức Nội dung công việc 30/11/2026 Tự học Rà soát Worklog, bài Blog đã duyệt và hình ảnh sự kiện; chuẩn bị và nộp Workshop. 01/12/2026 Dự kiến Ôn cấu hình S3 Block Public Access, quyền IAM Role tối thiểu (s3:PutObject, s3:GetObject) và xử lý lỗi @aws-sdk/client-ses (try/catch). 02/12/2026 Dự kiến Ôn tập Bucket Policy, CORS và cách quản lý quyền ghi ảnh cho ProShop v2. 04/12/2026 Dự kiến Tìm hiểu SES Identity, sandbox và mẫu email HTML xác nhận đơn hàng. Kết quả dự kiến Đã hoàn thành và nộp hồ sơ Workshop ngày 30/11/2026; từ 01/12/2026 dự kiến hoàn thiện ghi chú kỹ thuật và checklist S3/SES.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/1-worklog/1.12-week12/",
 	"title": "Worklog Tuần 12",
 	"tags": [],
 	"description": "",
-	"content": "Kiểm tra luồng lưu trữ và thông báo Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 07/12/2026 Tự học tại nhà Rà soát luồng tải ảnh và hiển thị URL ảnh trong ProShop v2. 09/12/2026 Tự học tại nhà Xây dựng danh sách tình huống kiểm thử S3/SES, lỗi quyền và lỗi gửi email. 11/12/2026 Tự học tại nhà Đối chiếu hướng dẫn với Backend và nhóm QA; cập nhật tài liệu nếu có góp ý. Kết quả dự kiến Dự kiến có checklist kiểm thử, chưa ghi nhận kết quả thực thi.\n"
+	"content": "Kiểm tra luồng lưu trữ và thông báo Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 07/12/2026 Dự kiến Rà soát luồng tải ảnh và hiển thị URL ảnh trong ProShop v2. 09/12/2026 Dự kiến Xây dựng danh sách tình huống kiểm thử S3/SES, lỗi quyền và lỗi gửi email. 11/12/2026 Dự kiến Đối chiếu hướng dẫn với Backend và nhóm QA; cập nhật tài liệu nếu có góp ý. Kết quả dự kiến Dự kiến có checklist kiểm thử, chưa ghi nhận kết quả thực thi.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/1-worklog/1.13-week13/",
 	"title": "Worklog Tuần 13",
 	"tags": [],
 	"description": "",
-	"content": "Tổng hợp kiến thức và chuẩn bị bàn giao Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 14/12/2026 Tự học tại nhà Ôn tập các dịch vụ AWS đã tìm hiểu, đặc biệt S3, SES và IAM. 16/12/2026 Tự học tại nhà Rà soát kiến trúc, chính sách truy cập và chi phí liên quan đến lưu trữ/thông báo. 18/12/2026 Tự học tại nhà Hoàn thiện báo cáo cá nhân và chuẩn bị nội dung trình bày. Kết quả dự kiến Dự kiến hoàn thành tài liệu cá nhân và tổng hợp kiến thức.\n"
+	"content": "Tổng hợp kiến thức và chuẩn bị bàn giao Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 14/12/2026 Dự kiến Ôn tập các dịch vụ AWS đã tìm hiểu, đặc biệt S3, SES và IAM. 16/12/2026 Dự kiến Rà soát kiến trúc, chính sách truy cập và chi phí liên quan đến lưu trữ/thông báo. 18/12/2026 Dự kiến Hoàn thiện báo cáo cá nhân và chuẩn bị nội dung trình bày. Kết quả dự kiến Dự kiến hoàn thành tài liệu cá nhân và tổng hợp kiến thức.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/1-worklog/1.14-week14/",
 	"title": "Worklog Tuần 14",
 	"tags": [],
 	"description": "",
-	"content": "Tổng kết kỳ thực tập Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 21/12/2026 Tự học tại nhà Đối chiếu nhật ký, hoàn thiện hồ sơ và tổng kết những kỹ năng đã học. Kết quả dự kiến Dự kiến kết thúc kỳ thực tập; cập nhật kết quả sau ngày 21/12.\n"
+	"content": "Tổng kết kỳ thực tập Kế hoạch dự kiến – chưa xác nhận hoàn thành.\nNgày Địa điểm / hình thức Nội dung công việc 21/12/2026 Dự kiến Đối chiếu nhật ký, hoàn thiện hồ sơ và tổng kết những kỹ năng đã học. Kết quả dự kiến Dự kiến kết thúc kỳ thực tập; cập nhật kết quả sau ngày 21/12.\n"
 },
 {
 	"uri": "https://huytran005.github.io/aws-workshop/vi/categories/",

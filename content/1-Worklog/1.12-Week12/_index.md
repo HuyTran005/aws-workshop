@@ -12,9 +12,9 @@ pre: " <b> 1.12. </b> "
 
 | Date | Location / format | Activity |
 | --- | --- | --- |
-| 07/12/2026 | Self-study at home | Review the image upload flow and product image URLs in ProShop v2. |
-| 09/12/2026 | Self-study at home | Draft S3/SES test scenarios, including permission and email delivery failures. |
-| 11/12/2026 | Self-study at home | Review guidance with backend and QA members and update documentation if needed. |
+| 07/12/2026 | Planned | Review the image upload flow and product image URLs in ProShop v2. |
+| 09/12/2026 | Planned | Draft S3/SES test scenarios, including permission and email delivery failures. |
+| 11/12/2026 | Planned | Review guidance with backend and QA members and update documentation if needed. |
 
 ### Expected outcomes
 

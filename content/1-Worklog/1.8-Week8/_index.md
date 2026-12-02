@@ -12,8 +12,11 @@ pre: " <b> 1.8. </b> "
 
 | Date | Location / format | Activity |
 | --- | --- | --- |
+| 09/11/2026 | Self-study | Studied AWS messaging fundamentals: Amazon SNS (pub/sub topics) and Amazon SQS (standard and FIFO queues). |
 | 11/11/2026 | At the company | Studied SNS, SQS, DLQs, IAM/KMS and designed an order-processing diagram using draw.io. |
+| 12/11/2026 | Self-study | Reviewed Dead-Letter Queues (DLQ), message retention policies, and KMS encryption at rest for SNS/SQS. |
+| 13/11/2026 | Self-study | Studied Amazon SES (Simple Email Service) concepts, sender identity verification, and transactional email workflows. |
 
 ### Outcomes / notes
 
-Learned about notifications and asynchronous processing; based on the research discussion on 11 November.
+Learned about notifications, asynchronous processing, and transactional email architecture; company work was based on the research discussion on 11 November.

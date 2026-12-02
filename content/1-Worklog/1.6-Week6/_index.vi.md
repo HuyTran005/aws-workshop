@@ -6,15 +6,14 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-## Tự học về AWS
-
-**Nội dung tự học bổ sung (gợi ý, cần xác nhận thực tế).**
+## Tự học mạng AWS
 
 | Ngày | Địa điểm / hình thức | Nội dung công việc |
 | --- | --- | --- |
-| 26/10–01/11/2026 | Tự học tại nhà | Đọc tài liệu Amazon VPC, public/private subnet và route table. |
-| 26/10–01/11/2026 | Tự học tại nhà | Tìm hiểu Internet Gateway, Security Group và thử phác thảo sơ đồ mạng bằng draw.io. |
+| 26/10/2026 | Tự học | Tự đọc tài liệu Amazon VPC, public/private subnet, quy hoạch CIDR và route table. |
+| 28/10/2026 | Tự học | Tự tìm hiểu Internet Gateway, NAT Gateway, Security Group với Network ACL và phác thảo sơ đồ mạng bằng draw.io. |
+| 30/10/2026 | Tự học | Tự tìm hiểu AWS Systems Manager (SSM) Session Manager để kết nối EC2 an toàn không cần mở cổng SSH 22. |
 
-### Kết quả dự kiến
+### Kết quả / ghi chú
 
-Hiểu cách tổ chức mạng AWS và kiểm soát lưu lượng truy cập.
+Hiểu cách tổ chức mạng trên AWS, kiểm soát lưu lượng truy cập và phương thức truy cập EC2 an toàn.
